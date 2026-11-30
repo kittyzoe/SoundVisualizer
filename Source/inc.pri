@@ -1,7 +1,9 @@
 #
 # modify this two folder location to fit your environment
 #
+##
 UESRCROOT = "C:/UnrealEngine/Engine/Source"
+#UESRCROOT = "/Users/zoezoe/UnrealEngine/Engine/Source"
 WINKITSROOT = "C:/Program Files (x86)/Windows Kits/10"
 #
 INCLUDEPATH += $$WINKITSROOT/include/10.0.22621.0/ucrt
@@ -12,12 +14,14 @@ INCLUDEPATH += "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools
 #  #           "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433"
 #
 #
+INCLUDEPATH += $$UESRCROOT
 INCLUDEPATH += $$UESRCROOT/Runtime/AdpcmAudioDecoder/Module/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/AdvancedWidgets/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/Advertising/Advertising/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/Advertising/Android/AndroidAdvertising/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/Advertising/IOS/IOSAdvertising/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/AIModule/Public
+INCLUDEPATH += $$UESRCROOT/Runtime/AIModule/Classes
 INCLUDEPATH += $$UESRCROOT/Runtime/Analytics/Analytics/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/Analytics/AnalyticsET/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/Analytics/AnalyticsSwrve/Public
@@ -70,9 +74,16 @@ INCLUDEPATH += $$UESRCROOT/Runtime/Datasmith/CADKernel/Base/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/Datasmith/DatasmithCore/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/Datasmith/DirectLink/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/DeveloperSettings/Public
+INCLUDEPATH += $$UESRCROOT/Developer/CollectionManager/Public
+INCLUDEPATH += $$UESRCROOT/Developer/SourceControl/Public
+INCLUDEPATH += $$UESRCROOT/Developer/DeveloperToolSettings/Classes
+INCLUDEPATH += $$UESRCROOT/Developer/AssetTools/Public
+INCLUDEPATH += $$UESRCROOT/Developer/ToolMenus/Public
+INCLUDEPATH += $$UESRCROOT/Developer/MeshReductionInterface/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/Engine/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/EngineMessages/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/EngineSettings/Public
+INCLUDEPATH += $$UESRCROOT/Runtime/EngineSettings/Classes
 INCLUDEPATH += $$UESRCROOT/Runtime/Experimental/Animation/Constraints/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/Experimental/Chaos/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/Experimental/ChaosCore/Public
@@ -101,7 +112,9 @@ INCLUDEPATH += $$UESRCROOT/Runtime/GameMenuBuilder/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/GameplayDebugger/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/GameplayMediaEncoder/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/GameplayTags/Public
+INCLUDEPATH += $$UESRCROOT/Runtime/GameplayTags/Classes
 INCLUDEPATH += $$UESRCROOT/Runtime/GameplayTasks/Public
+INCLUDEPATH += $$UESRCROOT/Runtime/GameplayTasks/Classes
 INCLUDEPATH += $$UESRCROOT/Runtime/GeometryCore/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/GeometryFramework/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/HardwareSurvey/Public
@@ -111,6 +124,7 @@ INCLUDEPATH += $$UESRCROOT/Runtime/ImageCore/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/ImageWrapper/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/ImageWriteQueue/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/InputCore/Public
+INCLUDEPATH += $$UESRCROOT/Runtime/InputCore/Classes
 INCLUDEPATH += $$UESRCROOT/Runtime/InputDevice/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/InstallBundleManager/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/InteractiveToolsFramework/Public
@@ -131,6 +145,10 @@ INCLUDEPATH += $$UESRCROOT/Runtime/LiveLinkAnimationCore/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/LiveLinkInterface/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/LiveLinkMessageBusFramework/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/MassEntity/Public
+INCLUDEPATH += $$UESRCROOT/Runtime/Mass/MassEngine/Public
+INCLUDEPATH += $$UESRCROOT/Runtime/Mass/MassCore/Public
+INCLUDEPATH += $$UESRCROOT/Runtime/Mass/MassDeveloper/Public
+INCLUDEPATH += $$UESRCROOT/Runtime/Mass/MassSignals/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/MathCore/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/Media/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/MediaAssets/Public
@@ -152,6 +170,7 @@ INCLUDEPATH += $$UESRCROOT/Runtime/NavigationSystem/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/Navmesh/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/Net/Common/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/Net/Core/Public
+INCLUDEPATH += $$UESRCROOT/Runtime/Net/Core/Classes
 INCLUDEPATH += $$UESRCROOT/Runtime/NetworkFile/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/NetworkFileSystem/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/Networking/Public
@@ -254,8 +273,169 @@ INCLUDEPATH += $$UESRCROOT/Runtime/WidgetCarousel/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/Windows/D3D11RHI/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/Windows/WindowsPlatformFeatures/Public
 INCLUDEPATH += $$UESRCROOT/Runtime/XmlParser/Public
+INCLUDEPATH += $$UESRCROOT/Runtime/StudioTelemetry/Public
+##
+INCLUDEPATH += $$UESRCROOT/Developer/Settings/Public
+INCLUDEPATH += $$UESRCROOT/Developer/MeshMergeUtilities/Public
+INCLUDEPATH += $$UESRCROOT/Developer/MeshUtilities/Public
+INCLUDEPATH += $$UESRCROOT/Developer/GeometryProcessingInterfaces/Public
+INCLUDEPATH += $$UESRCROOT/Developer/MessageLog/Public
+INCLUDEPATH += $$UESRCROOT/Developer/DesktopPlatform/Public
+
+
+##
+INCLUDEPATH += $$UESRCROOT/Editor/UnrealEd/Classes
+INCLUDEPATH += $$UESRCROOT/Editor/BlueprintGraph/Public
+INCLUDEPATH += $$UESRCROOT/Editor/BlueprintGraph/Classes
+INCLUDEPATH += $$UESRCROOT/Editor/KismetCompiler/Public
+INCLUDEPATH += $$UESRCROOT/Editor/UnrealEd/Public
+INCLUDEPATH += $$UESRCROOT/Editor/UnrealEd/Classes
+INCLUDEPATH += $$UESRCROOT/Editor/Blutility/Public
+INCLUDEPATH += $$UESRCROOT/Editor/Blutility/Classes
+INCLUDEPATH += $$UESRCROOT/Editor/LevelEditor/Public
+INCLUDEPATH += $$UESRCROOT/Editor/UMGEditor/Public
+INCLUDEPATH += $$UESRCROOT/Editor/UMGEditor/Classes
+#
+INCLUDEPATH += $$UESRCROOT/Editor/SequencerCore/Public
+INCLUDEPATH += $$UESRCROOT/Editor/Sequencer/Public
+INCLUDEPATH += $$UESRCROOT/Editor/PropertyEditor/Public
+INCLUDEPATH += $$UESRCROOT/Editor/AnimGraph/Public
+INCLUDEPATH += $$UESRCROOT/Editor/ContentBrowser/Public
+INCLUDEPATH += $$UESRCROOT/Editor/StaticMeshEditor/Private
+INCLUDEPATH += $$UESRCROOT/Editor/EditorFramework/Public
+INCLUDEPATH += $$UESRCROOT/Editor/DataLayerEditor/Public
+INCLUDEPATH += $$UESRCROOT/Editor/Kismet/Public
+INCLUDEPATH += $$UESRCROOT/Editor/MainFrame/Public
+
 ##
 INCLUDEPATH += $$UESRCROOT/Runtime/Engine/Classes
+##
+
+
+
+## Editor
+INCLUDEPATH += $$UESRCROOT/../Plugins/Editor/DataValidation/Source/DataValidation/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Editor/WorldPartitionHLODUtilities/Source/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/ModelViewViewModel/Source/ModelViewViewModel/Public
+
+
+
+##
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/GameplayAbilities/Source/GameplayAbilities/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/EnhancedInput/Source/EnhancedInput/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/ChunkDownloader/Source/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/GameFeatures/Source/GameFeatures/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/ModularGameplay/Source/ModularGameplay/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/CommonUI/Source/CommonUI/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/CommonUI/Source/CommonInput/Public
+
+## online subsystem
+INCLUDEPATH += $$UESRCROOT/../Plugins/Online/OnlineSubsystem/Source/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Online/OnlineServices/Source/OnlineServicesInterface/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Online/OnlineSubsystemUtils/Source/OnlineSubsystemUtils/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Online/OnlineFramework/Source/Hotfix/Public
+## EOS
+INCLUDEPATH += $$UESRCROOT/ThirdParty/EOSSDK/SDK/Include
+
+##
+## Niagara
+INCLUDEPATH += $$UESRCROOT/../Plugins/FX/Niagara/Source/Niagara/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/FX/Niagara/Source/Niagara/Classes
+INCLUDEPATH += $$UESRCROOT/../Plugins/FX/Niagara/Source/NiagaraCore/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/FX/Niagara/Source/NiagaraShader/Public
+
+## Database
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/Database/SQLiteCore/Source/SQLiteCore/Public
+
+
+##
+##
+INCLUDEPATH += $$UESRCROOT/../Plugins/Experimental/StudioTelemetry/Source/StudioTelemetry/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Experimental/AsyncMessageSystem/Source/AsyncMessageSystem/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Experimental/Mover/Source/Mover/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Experimental/MeshModelingToolsetExp/Source/MeshModelingToolsExp/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Experimental/MeshModelingToolsetExp/Source/MeshModelingToolsEditorOnlyExp/Public
+
+##
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/GameplayAbilities/Source/GameplayAbilitiesEditor/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/SignificanceManager/Source/SignificanceManager/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MeshModelingToolset/Source/MeshModelingTools/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MeshModelingToolset/Source/ModelingComponents/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MeshModelingToolset/Source/ModelingComponentsEditorOnly/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MeshModelingToolset/Source/ModelingOperators/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MeshModelingToolset/Source/ModelingOperatorsEditorOnly/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MeshModelingToolset/Source/SkeletalMeshModifiers/Public
+## DMX
+INCLUDEPATH += $$UESRCROOT/../Plugins/VirtualProduction/DMX/DMXEngine/Source/DMXRuntime/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/VirtualProduction/DMX/DMXFixtures/Source/DMXFixtures/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/VirtualProduction/DMX/DMXPixelMapping/Source/DMXPixelMappingCore/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/VirtualProduction/DMX/DMXProtocol/Source/DMXProtocol/Public
+## Gameplay
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/GameplayStateTree/Source/GameplayStateTreeModule/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/StateTree/Source/StateTreeModule/Public
+## Pager2D
+INCLUDEPATH += $$UESRCROOT/../Plugins/2D/Paper2D/Source/Paper2D/Classes
+## Mass
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MassGameplay/Source/MassActors/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MassGameplay/Source/MassCharacterTrajectory/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MassGameplay/Source/MassCommon/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MassGameplay/Source/MassEQS/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MassGameplay/Source/MassGameplayDebug/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MassGameplay/Source/MassGameplayEditor/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MassGameplay/Source/MassGameplayExternalTraits/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MassGameplay/Source/MassGameplayTestSuite/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MassGameplay/Source/MassLOD/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MassGameplay/Source/MassMovement/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MassGameplay/Source/MassMovementEditor/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MassGameplay/Source/MassNetwork/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MassGameplay/Source/MassReplication/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MassGameplay/Source/MassRepresentation/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MassGameplay/Source/MassSimulation/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MassGameplay/Source/MassSmartObjects/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/MassGameplay/Source/MassSpawner/Public
+
+## HairStrands
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/HairStrands/Source/HairStrandsCore/Public
+
+
+## Animation
+INCLUDEPATH += $$UESRCROOT/../Plugins/Animation/MotionWarping/Source/MotionWarping/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Experimental/Animation/ContextualAnimation/Source/ContextualAnimation/Public
+
+## AI
+INCLUDEPATH += $$UESRCROOT/../Plugins/AI/MassAI/Source/MassAIBehavior/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/AI/MassCrowd/Source/MassCrowd/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/AI/MassAI/Source/MassNavigation/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/AI/MassAI/Source/MassZoneGraphNavigation/Public
+
+## ZoneGraph
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/ZoneGraph/Source/ZoneGraph/Public
+## SmartObjects
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/SmartObjects/Source/SmartObjectsModule/Public
+
+
+## AnimToTexture
+INCLUDEPATH += $$UESRCROOT/../Plugins/Experimental/AnimToTexture/Source/AnimToTexture/Public
+
+## ChaosVehiclesPlugin
+INCLUDEPATH += $$UESRCROOT/../Plugins/Experimental/ChaosVehiclesPlugin/Source/ChaosVehicles/Public
+## ChaosEditor
+INCLUDEPATH += $$UESRCROOT/../Plugins/Experimental/ChaosEditor/Source/FractureEditor/Public
+## GeometryCollectionPlugin
+INCLUDEPATH += $$UESRCROOT/../Plugins/Experimental/GeometryCollectionPlugin/Source/GeometryCollectionEditor/Public
+## Soundscape
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/Soundscape/Source/SoundScape/Public
+## AudioModulation
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/AudioModulation/Source/AudioModulation/Public
+## Metasound
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/Metasound/Source/MetasoundEditor/Public
+INCLUDEPATH += $$UESRCROOT/../Plugins/Runtime/Metasound/Source/MetasoundEngine/Public
+## Water
+INCLUDEPATH += $$UESRCROOT/../Plugins/Experimental/Water/Source/Runtime/Public
+
+
+
+
 
 
 

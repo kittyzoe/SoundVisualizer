@@ -1,0 +1,32 @@
+{
+    "FileVersion" : 3,
+	
+	"FriendlyName" : "FMOD Studio Integration",
+	"Version" : 20400,
+	"VersionName" : "2.04.00",
+	"CreatedBy" : "Firelight Technologies",
+	"CreatedByURL" : "http://fmod.com",
+	"Description" : "FMOD Studio Integration.",
+	"Category" : "Audio",
+	"EnabledByDefault" : true,
+
+	"Modules": [
+		{
+			"Name": "FMODStudio",
+			"Type": "Runtime",
+			"LoadingPhase": "PreDefault"
+		},
+		{
+			"Name": "FMODStudioEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+			"Linux"
+		]
+
+		}
+	],
+
+	"CanContainContent" : true,
+	"Installed" : true
+}

@@ -19,7 +19,9 @@ class SOUNDVISUALIZER_API UTootBPFuncsLib : public UBlueprintFunctionLibrary
      UFUNCTION(BlueprintCallable, BlueprintPure , Category = TOOTFuncsLib , meta=(WorldContext= "WorldContext"))
     static  bool ListFolderOnly(const FString& StartDirectory, TArray<FString>& FoundFilenames);
 
-
+    //
+    UFUNCTION(BlueprintCallable, BlueprintPure , Category = TOOTFuncsLib , meta=(WorldContext= "WorldContext"))
+    static  bool ListFileInFolder(const FString& Directory, TArray<FString>& FoundFilenames);
 
 	
 	

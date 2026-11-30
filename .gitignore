@@ -1,4 +1,5 @@
 Binaries
+Build/
 DerivedDataCache
 Intermediate
 Saved
@@ -12,3 +13,9 @@ Saved
 *.suo
 *.xcodeproj
 *.xcworkspace
+
+
+
+tootbd/
+.qtcreator
+TOOT_UE*.*

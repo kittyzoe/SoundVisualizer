@@ -9,26 +9,26 @@ public class SoundVisualizer : ModuleRules
 {
 	public SoundVisualizer(ReadOnlyTargetRules Target) : base(Target)
 	{
+
+              //  bUsePrecompiled = true;  // tootzoe disable compile code temploriay
+
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
 
- 
-		  
+       string PrjBuildCsFolder = ModuleDirectory;
 
+    //    Console.WriteLine(" RulesCompiler : = " + PrjBuildCsFolder);
 
-       string PrjBuildCsFolder = ModuleDirectory; 
+            //    string tmpStr = "$(PluginDir)/totozoe";
+//   Console.WriteLine("  (PluginDir) : =  " + tmpStr);
 
-        Console.WriteLine(" RulesCompiler : = " + PrjBuildCsFolder);
+              //  string FmodFolder =Path.GetFullPath(Path.Combine(PrjBuildCsFolder, "../../ThirdpartyLibs/FMOD" ) );
 
-		string tmpStr = "$(PluginDir)/totozoe";
-        Console.WriteLine("  (PluginDir) : =  " + tmpStr);
+      //  Console.WriteLine(" FmodFolder : = " + FmodFolder);
 
-		string FmodFolder =Path.GetFullPath(Path.Combine(PrjBuildCsFolder, "../../ThirdpartyLibs/FMOD" ) );
+        PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "EnhancedInput"
+        });
 
-        Console.WriteLine(" FmodFolder : = " + FmodFolder);
-
-        PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "EnhancedInput" });
-
-        PrivateDependencyModuleNames.AddRange(new string[] {  });
+        PrivateDependencyModuleNames.AddRange(new string[] {     "FMODStudio"  });
 
 		// Uncomment if you are using Slate UI
 		// PrivateDependencyModuleNames.AddRange(new string[] { "Slate", "SlateCore" });
@@ -38,23 +38,27 @@ public class SoundVisualizer : ModuleRules
 
 		// To include OnlineSubsystemSteam, add it to the plugins section in your uproject file with the Enabled attribute set to true
 	
-		PublicIncludePaths.AddRange(new string[] { Path.Combine(FmodFolder, "inc") });
+                //PublicIncludePaths.AddRange(new string[] { Path.Combine(FmodFolder, "inc") });
 
 		if (Target.Platform == UnrealTargetPlatform.Win64)
 		{
-			PublicAdditionalLibraries.Add(Path.GetFullPath( Path.Combine(FmodFolder, "libs/Win64/fmod_vc.lib") ));
+                        //PublicAdditionalLibraries.Add(Path.GetFullPath( Path.Combine(FmodFolder, "libs/Win64/fmod_vc.lib") ));
 
 
-            PublicDelayLoadDLLs.Add("fmod.dll");
+           // PublicDelayLoadDLLs.Add("fmod.dll");
 
-           RuntimeDependencies.Add(Path.GetFullPath(Path.Combine(FmodFolder, "libs/Win64/fmod.dll")) );
+         //  string originalDllPathname = Path.GetFullPath(Path.Combine(FmodFolder, "libs/Win64/fmod.dll"));
+         //  string prjBinDir = Path.GetFullPath(Path.Combine(PrjBuildCsFolder, "../../Binaries/Win64"));
+         //  RuntimeDependencies.Add(originalDllPathname    );
 
 
+
+        //   CopyFile(originalDllPathname  , Path.Combine(prjBinDir , "fmod.dll"));
 
         }
 		else if (Target.Platform == UnrealTargetPlatform.Android)
 		{
-            Console.WriteLine("Fix android libs dependencies.......");
+                   Console.WriteLine("Fix android libs dependencies.......");
         }
 		else
 		{
@@ -68,7 +72,7 @@ public class SoundVisualizer : ModuleRules
     // copy file function
     private void CopyFile(string source, string dest)
     {
-        Console.WriteLine("Copying {0} to {1}........", source, dest);
+        Console.WriteLine("Copying {0} to {1}  ........", source, dest);
         if (System.IO.File.Exists(dest))
         {
             System.IO.File.SetAttributes(dest, System.IO.File.GetAttributes(dest) & ~System.IO.FileAttributes.ReadOnly);

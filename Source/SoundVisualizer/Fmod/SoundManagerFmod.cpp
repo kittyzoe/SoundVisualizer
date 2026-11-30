@@ -21,12 +21,13 @@
 //------------------------------------------------------------------------
 
 
-
 #include "SoundManagerFmod.h"
 
-#include "SoundVisualizer/Public/FmodAudioManager.h"
+#include "FmodAudioManager.h"
 
-#include <fmod.hpp>
+#include "FMOD/fmod.hpp"
+//#include "FMOD/fmod_dsp_effects.h"
+
 
 #include <string>
 
@@ -69,7 +70,7 @@ int SoundManagerFmod::initialize()
     }else{
         mSystem->init(1,FMOD_INIT_NORMAL, nullptr);
         mSystem->createDSPByType(FMOD_DSP_TYPE_FFT, &mDsp);
-        mDsp->setParameterInt(FMOD_DSP_FFT_WINDOWTYPE , FMOD_DSP_FFT_WINDOW_TRIANGLE);
+        mDsp->setParameterInt(FMOD_DSP_FFT_WINDOW  , FMOD_DSP_FFT_WINDOW_TRIANGLE);
         mDsp->setParameterInt(FMOD_DSP_FFT_WINDOWSIZE , winRectSz);
     }
 
@@ -103,7 +104,7 @@ void SoundManagerFmod::keepMusicPathname(std::string sndPathname)
 }
 
 
-static FMOD_RESULT F_CALLBACK PlayingChannelCallback(FMOD_CHANNELCONTROL *channelcontrol, FMOD_CHANNELCONTROL_TYPE controltype, FMOD_CHANNELCONTROL_CALLBACK_TYPE callbacktype, void *commanddata1, void *commanddata2)
+static FMOD_RESULT F_CALL  PlayingChannelCallback(FMOD_CHANNELCONTROL *channelcontrol, FMOD_CHANNELCONTROL_TYPE controltype, FMOD_CHANNELCONTROL_CALLBACK_TYPE callbacktype, void *commanddata1, void *commanddata2)
 {
     if(controltype == FMOD_CHANNELCONTROL_CHANNEL){
         if(callbacktype == FMOD_CHANNELCONTROL_CALLBACK_END) {
@@ -179,7 +180,7 @@ int SoundManagerFmod::initializeLinerSpectrum(int maxBands)
         mBarsLinerAlgorithm.push_back(barSampleWidth);
     }
 
-    UE_LOG(LogTemp, Warning, TEXT("mBarsLinerAlgorithm size: %d") , mBarsLinerAlgorithm.size());
+    UE_LOG(LogTemp, Warning, TEXT("mBarsLinerAlgorithm size: %lld") , mBarsLinerAlgorithm.size());
 
     return mBarsLinerAlgorithm.size(); // effective count
 
@@ -220,7 +221,7 @@ int SoundManagerFmod::initializeLogSpectrum(int maxBands)
 
     }
 
-     UE_LOG(LogTemp, Warning, TEXT("mBarsLogAlgorithm sz = %d  ")  , mBarsLogAlgorithm.size());
+     UE_LOG(LogTemp, Warning, TEXT("mBarsLogAlgorithm sz = %lld  ")  , mBarsLogAlgorithm.size());
 
      return mBarsLogAlgorithm.size();
 }
