@@ -9,7 +9,7 @@
 
 #include <memory>
 
-#include "SoundVisualizer/Fmod/soundmanagerfmod.h"
+#include "SoundVisualizer/Fmod/SoundManagerFmod.h"
 
 #include "FmodAudioManager.generated.h"
 
