@@ -114,7 +114,7 @@ namespace UnrealBuildTool.Rules
                 }
                 else if (Target.Platform == UnrealTargetPlatform.IOS)
                 {
-                    linkExtension = "_iphoneos.a";
+                    linkExtension = ".a";
                     libPrefix = "lib";
                     staticLibExtension = ".a";
                     bAddRuntimeDependencies = false;
